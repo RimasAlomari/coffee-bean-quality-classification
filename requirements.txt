@@ -1,0 +1,9 @@
+# Libraries imported by notebooks/Multi_Media_Analysis_Project_DL2.ipynb
+# (google.colab is also used, but it is only available inside Google Colab)
+numpy
+opencv-python
+scikit-image
+scikit-learn
+pandas
+matplotlib
+jupyter
